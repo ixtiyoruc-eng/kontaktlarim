@@ -10,6 +10,9 @@ create table if not exists public.contacts (
 );
 create index if not exists contacts_user_idx on public.contacts(user_id);
 
+-- Kirgan foydalanuvchilarga jadvalga kirish huquqi (yangi loyihalarda avtomatik berilmaydi)
+grant select, insert, update, delete on public.contacts to authenticated;
+
 -- Har kim faqat o'z kontaktlarini ko'radi va o'zgartiradi
 alter table public.contacts enable row level security;
 drop policy if exists "contacts_select_own" on public.contacts;

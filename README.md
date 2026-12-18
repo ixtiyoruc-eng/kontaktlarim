@@ -15,4 +15,4 @@ Backend: [Supabase](https://supabase.com) (bepul tarif). Sayt: GitHub Pages.
 5. Ixtiyoriy: **Authentication → Providers → Email** da "Confirm email"ni o'chirsangiz, ro'yxatdan o'tgan zahoti kirasiz.
 6. GitHub'da **Settings → Pages → Branch: main, / (root) → Save**.
 
-`vendor/supabase.js` — `@supabase/supabase-js` 2.45.4 (MIT litsenziyasi, `vendor/supabase-LICENSE`).
+`vendor/supabase.js` — `@supabase/supabase-js` 2.120.0 (MIT litsenziyasi, `vendor/supabase-LICENSE`).

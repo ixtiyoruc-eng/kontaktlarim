@@ -1,7 +1,6 @@
-// Supabase loyihangiz sozlamalari.
-// Supabase → Project Settings → API (yoki "Connect") bo'limidan oling.
-// Bu ikkala qiymat ochiq (public) bo'lishi mumkin: ma'lumotlarni RLS qoidalari himoya qiladi.
+// Supabase loyihasi sozlamalari.
+// Bu yerda faqat OCHIQ (publishable) kalit turadi. Secret / service_role kalitni hech qachon bu yerga yozmang.
 window.KONTAKT_CONFIG = {
-  SUPABASE_URL: "",       // masalan: https://abcdxyz.supabase.co
-  SUPABASE_ANON_KEY: ""   // "anon public" kaliti
+  SUPABASE_URL: "https://dylietbljqsyrgldjiuh.supabase.co",
+  SUPABASE_ANON_KEY: "sb_publishable_42ZqR0kJNYGHZ2a42Ce7ow_UCQhVJXd"
 };
